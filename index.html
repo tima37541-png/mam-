@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Простой аккуратный сайт</title>
+    <style>
+        /* Базовые стили для всего документа */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f9fc;
+            color: #333;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        /* Стили для контейнера */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Стили для шапки сайта */
+        header {
+            background: linear-gradient(to right, #2c3e50, #3498db);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        /* Стили для основной части */
+        main {
+            flex: 1;
+            padding: 2rem 0;
+        }
+        
+        .content {
+            background-color: white;
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+        
+        .content h2 {
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #3498db;
+        }
+        
+        .content p {
+            margin-bottom: 1.2rem;
+            text-align: justify;
+        }
+        
+        .content ul, .content ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .content li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .highlight {
+            background-color: #f0f8ff;
+            padding: 1.5rem;
+            border-left: 4px solid #3498db;
+            margin: 1.5rem 0;
+            border-radius: 0 4px 4px 0;
+        }
+        
+        /* Стили для футера */
+        footer {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 2rem;
+        }
+        
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+        
+        .footer-links {
+            margin-top: 1rem;
+        }
+        
+        .footer-links a {
+            color: #3498db;
+            text-decoration: none;
+            margin: 0 10px;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: #ecf0f1;
+            text-decoration: underline;
+        }
+        
+        /* Адаптивность для мобильных устройств */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            header p {
+                font-size: 1rem;
+            }
+            
+            .content {
+                padding: 1.5rem;
+            }
+            
+            .container {
+                width: 95%;
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Добро пожаловать на наш сайт</h1>
+            <p>Простой, аккуратный и читабельный веб-сайт, созданный с использованием HTML и CSS в одном файле.</p>
+        </div>
+    </header>
+    
+    <main>
+        <div class="container">
+            <div class="content">
+                <h2>О нашем сайте</h2>
+                <p>Этот сайт является примером простой, но аккуратной веб-страницы, созданной с использованием только HTML и CSS в одном файле. Все стили находятся в разделе &lt;style&gt;, что делает код компактным и удобным для изучения.</p>
+                
+                <div class="highlight">
+                    <p><strong>Цель проекта:</strong> продемонстрировать, как создать чистый, читабельный и визуально приятный сайт, используя минимальное количество кода и базовые техники верстки.</p>
+                </div>
+                
+                <h2>Основные преимущества</h2>
+                <ul>
+                    <li><strong>Простота:</strong> Весь код находится в одном файле, что удобно для изучения и распространения.</li>
+                    <li><strong>Читабельность:</strong> Тщательно подобранные шрифты, размеры и межстрочные интервалы обеспечивают комфортное чтение.</li>
+                    <li><strong>Аккуратный дизайн:</strong> Использование отступов, теней и градиентов создает визуально приятный интерфейс.</li>
+                    <li><strong>Адаптивность:</strong> Сайт корректно отображается на различных устройствах и размерах экрана.</li>
+                </ul>
+                
+                <h2>Технологии, использованные в проекте</h2>
+                <ol>
+                    <li><strong>HTML5</strong> для структуры и содержания сайта</li>
+                    <li><strong>CSS3</strong> для стилизации и визуального оформления</li>
+                    <li><strong>Flexbox</strong> для создания адаптивной раскладки</li>
+                    <li><strong>Медиа-запросы</strong> для адаптации под мобильные устройства</li>
+                </ol>
+                
+                <p>Этот пример показывает, что даже с использованием базовых технологий можно создать привлекательный и функциональный веб-сайт. Все элементы страницы - заголовок, основное содержание и футер - имеют четкое визуальное разделение и логическую структуру.</p>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Простой сайт. Все права защищены.</p>
+            <p>Этот сайт создан в образовательных целях как пример веб-разработки.</p>
+            <div class="footer-links">
+                <a href="#">Главная</a>
+                <a href="#">О нас</a>
+                <a href="#">Контакты</a>
+                <a href="#">Политика конфиденциальности</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
